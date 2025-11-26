@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar Sesión - Hospital Conecta</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="left-box">
+    <div class="logo">HC</div>
+    <h2>Hospital Conecta</h2>
+    <p class="subtitle">Registro de citas médicas</p>
+    <p class="desc">
+      Accede y administra tus citas.<br>
+      Seguridad, privacidad y una experiencia sencilla.
+    </p>
+  </div>
+
+  <div class="right-box">
+    <h3>Iniciar Sesión</h3>
+    <p>Introduce tu usuario y contraseña</p>
+
+    <form id="loginForm">
+      <label>Usuario</label>
+      <input type="text" id="username" required>
+
+      <label>Contraseña</label>
+      <input type="password" id="password" required>
+
+      <button type="submit">Iniciar Sesión</button>
+      <p id="msg" class="msg"></p>
+    </form>
+  </div>
+
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>
